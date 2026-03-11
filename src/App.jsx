@@ -53,7 +53,7 @@ export const App = () => {
                     textAlign="center"
                     mb="6"
                 >
-                    Winc Weather App
+                    Weather App
                 </Heading>
 
                 <LocationSearch />
@@ -65,7 +65,7 @@ export const App = () => {
                 >
                     {locationName}
                 </Heading>
-                { weather && <WeatherIcon weather={weather} /> }
+                {weather && <WeatherIcon weather={weather} />}
             </Stack>
         </Center>
     )
